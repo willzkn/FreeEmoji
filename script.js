@@ -23,6 +23,9 @@ let currentCategory = 'Sonrisas y personas';
 
 // Show random ad
 function showRandomAd() {
+    // Los anuncios propios son opcionales: si no hay lista definida, no se muestra nada
+    if (typeof anuncios === "undefined" || !anuncios.length) return;
+
     const adContainer = document.createElement('div');
     adContainer.className = 'ad-container';
     
